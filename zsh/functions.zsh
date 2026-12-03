@@ -26,7 +26,7 @@ fa() {
 }
 
 hs() {
-  history 1 | grep --color=auto -i -- "$1"
+  fc -l 1 | grep --color=auto -i -- "$1"
 }
 
 brews() {

@@ -13,4 +13,5 @@ zinit light zsh-users/zsh-autosuggestions
 zinit light baliestridev/pnpm.plugin.zsh
 
 zinit snippet OMZP::brew
+zinit snippet OMZL::git.zsh
 zinit snippet OMZP::git
